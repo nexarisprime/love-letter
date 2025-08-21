@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="sidebar">
+        <div class="logo">
+            <a href="#">Samuel</a>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home" data-page="home.html" class="active">Home</a></li>
+                <li><a href="#projects" data-page="projects.html">Projects</a></li>
+                <li><a href="#about" data-page="about.html">About</a></li>
+                <li><a href="#skills" data-page="skills.html">Skills</a></li>
+                <li><a href="#contact" data-page="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <div class="main-content">
+        <section id="home"></section>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
